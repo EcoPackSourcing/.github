@@ -1,6 +1,6 @@
 # EcoPack Sourcing Ltd. — Cleanroom & Certified Sustainable Polymer Packaging Partner
 
-**[EcoPack Sourcing Ltd.](https://ecopacksourcing.com)** (`ecopacksourcing.com`), Geteie Group's sustainable polymer and cleanroom packaging division, converts **15,000+ MT annually** across **10,000-class HEPA positive-pressure cleanroom** extrusion and **5-layer MDO-PE co-extrusion** facilities in Fujian and Guangdong, China.
+**[EcoPack Sourcing Ltd.](https://ecopacksourcing.com)** (`ecopacksourcing.com`), Geteie Group's sustainable polymer and cleanroom packaging division, converts **15,000+ MT annually** across **10,000-class HEPA positive-pressure cleanroom** extrusion and **5-layer MDO-PE co-extrusion** facilities in Fujian and Fujian, China.
 
 Supplying **53 engineering-grade packaging lines**, EcoPack helps European, UK, North American, Australian, and Japanese importers eliminate plastic taxes, pass EU PPWR & PFAS audits, and meet sterile medical or ESD industrial packaging tolerances.
 
